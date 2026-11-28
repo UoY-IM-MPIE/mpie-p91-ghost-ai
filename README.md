@@ -36,6 +36,6 @@ To complete the practical today, you should implement the more advanced ghost AI
 If you complete all of the above tasks before the end of the practical, or would like to continue to develop your skills in your free study time, then you should consider attempting the following tasks:
 
 - Create a timer that shows the player how long they have successfully evaded the ghost
-- Add a high score board, which records the longest time that a player has been able to evade the ghost (see https://www.youtube.com/watch?v=gjFsrVWQaQw)
+- Add a high score board, which records the longest time that a player has been able to evade the ghost (see https://discussions.unity.com/t/solved-showing-score-based-on-time-passed/729828/3)
 - Use Unity’s instantiate function to spawn multiple ghosts in the scene (see http://docs.unity3d.com/Manual/InstantiatingPrefabs.html)
 - Make an animated ghost that has multiple animations based on the different AI states
